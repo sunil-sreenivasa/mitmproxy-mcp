@@ -152,7 +152,7 @@ class MitmController:
 
         up_proxy = upstream_proxy or self.cli_upstream_proxy
         if up_proxy:
-            opts.update(mode=f"upstream:{up_proxy}")
+            opts.update(mode=[f"upstream:{up_proxy}"])
             logger.info("upstream_proxy_configured", url=up_proxy)
 
         if web:
